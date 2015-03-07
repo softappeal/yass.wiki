@@ -1,1 +1,20 @@
-Welcome to the yass wiki!
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide1.GIF)
+***
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide2.GIF)
+***
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide3.GIF)
+***
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide4.GIF)
+***
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide5.GIF)
+***
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide6.GIF)
+***
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide7.GIF)
+***
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide8.GIF)
+***
+![image](https://raw.github.com/wiki/softappeal/yass/data/yass/Slide9.GIF)
+
+[PDF](https://raw.github.com/wiki/softappeal/yass/data/yass.pdf)
+[PowerPoint](https://raw.github.com/wiki/softappeal/yass/data/yass.pptx)
