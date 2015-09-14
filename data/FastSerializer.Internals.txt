@@ -58,7 +58,7 @@ class FieldHandler {
             if (typeHandler == null) {
                 writeObject(value)
             } else {
-                typeHandler.write(value)
+                typeHandler.writeBody(value)
             }
         }
     }
