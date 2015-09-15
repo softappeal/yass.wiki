@@ -67,6 +67,7 @@ class FieldHandler {
 Map<Object, Integer> object2reference
 
 class ClassTypeHandler extends TypeHandler {
+    List<FieldHandler> fieldHandlers
     void writeBody(Object value) {
         fieldHandlers.forEach(fieldHandler -> fieldHandler.write(value))
         writeVarInt(0)
