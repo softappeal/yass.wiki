@@ -1,7 +1,7 @@
 ### Packages
 ![image](https://raw.github.com/wiki/softappeal/yass/data/packages.png)
-### Package core.remote
-![image](https://raw.github.com/wiki/softappeal/yass/data/remote.gif)
+### Overview
+![image](https://raw.github.com/wiki/softappeal/yass/data/overview.gif)
 ### Tutorial
 ![image](https://raw.github.com/wiki/softappeal/yass/data/tutorial.gif)
 ### Package serialize
